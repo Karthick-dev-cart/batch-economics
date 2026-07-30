@@ -1,0 +1,9 @@
+{
+  "volume": 5000,
+  "avg_input_tokens": 3000,
+  "avg_output_tokens": 1200,
+  "model": "claude-opus-4-8",
+  "sla_hours": 48,
+  "batch_turnaround_hours": 24,
+  "batch_discount": 0.5
+}

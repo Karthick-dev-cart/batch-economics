@@ -1,0 +1,9 @@
+{
+  "volume": 20000,
+  "avg_input_tokens": 500,
+  "avg_output_tokens": 150,
+  "model": "claude-sonnet-4-8",
+  "sla_hours": 1,
+  "batch_turnaround_hours": 24,
+  "batch_discount": 0.5
+}
