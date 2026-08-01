@@ -32,10 +32,12 @@ its SLA?" It does pure arithmetic over a bundled pricing table and
 parameters you supply. It does not call any API, does not look at live
 traffic, and does not make per-request routing decisions at runtime.
 
-A live, per-request cost/latency router is a different, harder problem —
-that's `pareto-router`, a planned (not yet built) sibling project in this
-portfolio. `batch-economics` is the spreadsheet you run *before* deciding
-whether `pareto-router` is even worth building for a given workload.
+`pareto-router`, a sibling project in this portfolio, answers a related but
+different offline question: given a historical log of *actual* cost/quality
+outcomes across models, which choices were empirically worth it? Both tools
+are offline analyzers, not live routers — `batch-economics` plans a
+real-time-vs-batch split ahead of time from a pricing table, `pareto-router`
+audits what already happened from a log.
 
 ## Install
 
